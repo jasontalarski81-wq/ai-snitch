@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Snitch — Support & Privacy</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, 'Helvetica Neue', sans-serif; background: #0a0a0a; color: #fff; }
+a { color: #00e5ff; text-decoration: none; }
+nav { background: #111; border-bottom: 1px solid #222; padding: 16px 24px; display: flex; align-items: center; gap: 12px; }
+nav h1 { font-size: 18px; font-weight: 900; letter-spacing: 1px; }
+nav h1 span { color: #00e5ff; }
+.tabs { display: flex; gap: 8px; margin-left: auto; }
+.tab { padding: 8px 16px; border-radius: 20px; font-size: 13px; font-weight: 700; cursor: pointer; border: 1px solid #333; color: #aaa; background: transparent; transition: all 0.2s; }
+.tab.active { background: #00e5ff; color: #000; border-color: #00e5ff; }
+.page { display: none; max-width: 760px; margin: 0 auto; padding: 48px 24px; }
+.page.active { display: block; }
+h2 { font-size: 28px; font-weight: 900; margin-bottom: 8px; }
+h2 span { color: #00e5ff; }
+.sub { color: #666; margin-bottom: 32px; font-size: 15px; }
+h3 { font-size: 16px; font-weight: 800; margin: 24px 0 8px; color: #00e5ff; }
+p, li { color: #aaa; font-size: 15px; line-height: 1.7; }
+ul { padding-left: 20px; margin-bottom: 12px; }
+.card { background: #141414; border: 1px solid #222; border-radius: 14px; padding: 20px; margin-bottom: 16px; }
+.contact-row { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-bottom: 1px solid #1e1e1e; }
+.contact-row:last-child { border-bottom: none; }
+.contact-label { font-size: 12px; color: #555; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 2px; }
+.contact-val { color: #fff; font-weight: 600; font-size: 15px; }
+footer { text-align: center; padding: 32px; color: #333; font-size: 13px; border-top: 1px solid #1a1a1a; margin-top: 60px; }
+footer span { color: #00e5ff; }
+</style>
+</head>
+<body>
+
+<nav>
+  <h1>AI <span>SNITCH</span></h1>
+  <div class="tabs">
+    <div class="tab active" onclick="showPage('support')">Support</div>
+    <div class="tab" onclick="showPage('privacy')">Privacy Policy</div>
+  </div>
+</nav>
+
+<!-- SUPPORT -->
+<div id="page-support" class="page active">
+  <h2>App <span>Support</span></h2>
+  <p class="sub">Need help with AI Snitch? We've got you covered.</p>
+
+  <div class="card">
+    <div class="contact-row">
+      <div>
+        <div class="contact-label">Email Support</div>
+        <div class="contact-val"><a href="mailto:info@trustmanai.com">info@trustmanai.com</a></div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div>
+        <div class="contact-label">Developer</div>
+        <div class="contact-val">Trustman AI</div>
+      </div>
+    </div>
+    <div class="contact-row">
+      <div>
+        <div class="contact-label">Response Time</div>
+        <div class="contact-val">Within 24–48 hours</div>
+      </div>
+    </div>
+  </div>
+
+  <h3>Frequently Asked Questions</h3>
+
+  <div class="card">
+    <h3 style="margin-top:0">How does AI Snitch detect fake media?</h3>
+    <p>AI Snitch uses advanced machine learning models to analyze photos, videos, text, memes, documents, and URLs for signs of AI generation or manipulation. Results are scored and explained in plain language.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">Are my photos or files stored?</h3>
+    <p>No. Media you scan is processed on-device or sent to our secure analysis server only for the duration of the scan. Nothing is stored, retained, or shared after the scan is complete.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">How many free scans do I get?</h3>
+    <p>Free users get 5 scans per day across all media types. Upgrade to Pro for unlimited scans, priority analysis, and detailed reports.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">How do I cancel my subscription?</h3>
+    <p>Subscriptions are managed through your Apple ID. Go to <strong>Settings → Apple ID → Subscriptions</strong> on your iPhone to cancel at any time. Cancellations take effect at the end of your billing period.</p>
+  </div>
+
+  <div class="card">
+    <h3 style="margin-top:0">How accurate is the detection?</h3>
+    <p>AI Snitch uses state-of-the-art models with high accuracy, but no AI detection tool is 100% perfect. Results should be used as a guide alongside your own judgment. We're constantly improving our models.</p>
+  </div>
+</div>
+
+<!-- PRIVACY -->
+<div id="page-privacy" class="page">
+  <h2>Privacy <span>Policy</span></h2>
+  <p class="sub">Last updated: March 31, 2026</p>
+
+  <p>Trustman AI ("we," "us," or "our") built AI Snitch as a commercial app. This page informs you of our policies regarding the collection, use, and disclosure of personal information when you use our app.</p>
+
+  <h3>Information We Collect</h3>
+  <div class="card">
+    <ul>
+      <li><strong>Media you submit for scanning</strong> — Photos, videos, text, documents, or URLs submitted for analysis. These are processed for scan results only and are not stored after processing.</li>
+      <li><strong>Usage data</strong> — Anonymous data about how you use the app (features used, scan counts) to improve the service.</li>
+      <li><strong>Device information</strong> — Device type, OS version, and app version for troubleshooting and compatibility.</li>
+    </ul>
+  </div>
+
+  <h3>How We Use Your Information</h3>
+  <div class="card">
+    <ul>
+      <li>To provide and improve the AI detection service</li>
+      <li>To enforce scan limits for free users</li>
+      <li>To diagnose technical issues</li>
+      <li>To communicate important updates (if you've opted in)</li>
+    </ul>
+  </div>
+
+  <h3>Data Sharing</h3>
+  <div class="card">
+    <p>We do not sell, trade, or rent your personal information to third parties. Media you scan is never shared with any third party. We may use anonymized, aggregated usage data to improve our models.</p>
+  </div>
+
+  <h3>Data Retention</h3>
+  <div class="card">
+    <p>Media submitted for scanning is not retained after the scan result is returned. Scan history is stored locally on your device only. We do not store your scans on our servers.</p>
+  </div>
+
+  <h3>Children's Privacy</h3>
+  <div class="card">
+    <p>AI Snitch is not directed to children under 13. We do not knowingly collect personal information from children under 13.</p>
+  </div>
+
+  <h3>Your Rights</h3>
+  <div class="card">
+    <p>You may request deletion of any account data by emailing <a href="mailto:info@trustmanai.com">info@trustmanai.com</a>. We will respond within 30 days.</p>
+  </div>
+
+  <h3>Changes to This Policy</h3>
+  <div class="card">
+    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page with an updated date.</p>
+  </div>
+
+  <h3>Contact Us</h3>
+  <div class="card">
+    <p>Questions about this Privacy Policy? Contact us at <a href="mailto:info@trustmanai.com">info@trustmanai.com</a></p>
+  </div>
+</div>
+
+<footer>© 2026 <span>Trustman AI</span> · All Rights Reserved</footer>
+
+<script>
+function showPage(id) {
+  document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+  document.getElementById('page-' + id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+</body>
+</html>
